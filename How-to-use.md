@@ -4,7 +4,7 @@
 
 **1.(Strongly recommended!)Create a fresh copy of MW2 base game and do the rest of modding work on top of the copy to avoid any kind of modification to the original data.**
 
-For example, copy the game from "E:\Steam\SteamApps\common\Call of Duty Modern Warfare 2" to "E:\Games\Call of Duty Modern Warfare 2".
+For example: copy the game from "E:\Steam\SteamApps\common\Call of Duty Modern Warfare 2" to "E:\Games\Call of Duty Modern Warfare 2".
 
 Avoiding the override of original files is ensured in the mod(steam_api.dll is identical to the one in the steam version), so the chance of being banned is relatively small in theory even if you didn't do this. 
 
