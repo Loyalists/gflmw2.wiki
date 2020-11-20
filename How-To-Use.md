@@ -10,8 +10,10 @@
 
 > Always follow the guide to ensure the safety of your account while having fun with mods.
 
-**2.Copy all files contained in the mod(spdata, zone, iw4sp_codmod.exe, etc...) to the copy of MW2 you've just made.**
+**2.Download the latest release in https://github.com/Loyalists/GFLMW2/releases.**
+
+**3.Copy all files contained in the mod(spdata, zone, iw4sp_codmod.exe, etc...) to the copy of MW2 you've just made.**
 > ![](https://github.com/Loyalists/GFLMW2/blob/main/wiki/how_to_use/how_to_use.png)
 
-**3.Launch the game with iw4sp_codmod.exe and have fun!**
+**4.Launch the game with iw4sp_codmod.exe and have fun!**
 > ![](https://github.com/Loyalists/GFLMW2/blob/main/wiki/gallery/campaignmenu.jpg)
