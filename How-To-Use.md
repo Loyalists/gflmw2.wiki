@@ -6,7 +6,7 @@
 
 > For example: copy the game from "E:\Steam\SteamApps\common\Call of Duty Modern Warfare 2" to "E:\Games\Call of Duty Modern Warfare 2".
 
-> Avoiding the override of original files is ensured in the mod(steam_api.dll is identical to the one in the steam version), so the chance of being banned is relatively small in theory even if you didn't do this. 
+> Avoiding the override of original files is ensured in the mod(steam_api.dll is identical to the one in the steam version), so the chance of being banned is 0% in theory even if you didn't do this. 
 
 > Always follow the guide to ensure the safety of your account while having fun with mods.
 
