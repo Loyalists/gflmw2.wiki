@@ -56,3 +56,18 @@
 
 * **[Suomi](https://www.pixiv.net/artworks/74266752)**
 > Carlos
+
+* **[Commander](https://steamcommunity.com/sharedfiles/filedetails/?id=1933416969)**
+> Clancy
+
+***
+
+* Technical Support
+> GEEKiDoS
+
+> k7Ysh5A_4.1.
+
+* Special Thanks
+> Johnny
+
+***
