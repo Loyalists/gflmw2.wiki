@@ -7,14 +7,17 @@
 * **[HK416](https://3d.nicovideo.jp/works/td52205)**
 > SIMCITY3000SE
 
-* **[UMP9](https://3d.nicovideo.jp/works/td56548)**
+* **[G11](https://3d.nicovideo.jp/works/td48088)**
 > SIMCITY3000SE
 
-* **[G11](https://3d.nicovideo.jp/works/td48088)**
+* **[UMP9](https://3d.nicovideo.jp/works/td56548)**
 > SIMCITY3000SE
 
 * **[UMP45](https://www.deviantart.com/blade-wild/art/Girls-Frontline-UMP45-757294840)**
 > Blade-Wild
+
+* **[UMP40](https://steamcommunity.com/sharedfiles/filedetails/?id=1669632945)**
+> bit_wvwan
 
 * **[M4A1](https://sketchfab.com/3d-models/girls-frontline-m4a1-71624718f652497da4db9eea97d4a868)**
 > Blade-Wild
@@ -41,6 +44,9 @@
 
 * **[TAC-50](https://www.pixiv.net/artworks/80294298)**
 > 阡陌菌
+
+* **[RFB](https://www.pixiv.net/artworks/81661321)**
+> NxhardcorE
 
 * **[Type-97](https://www.pixiv.net/artworks/74266986)**
 > Carlos
