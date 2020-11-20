@@ -35,3 +35,12 @@
 > uck_eck_uck 
 
 > eLLine
+
+* **[Type-97](https://www.pixiv.net/artworks/74266986)**
+> Carlos
+
+* **[Springfield](https://www.pixiv.net/artworks/74490805)**
+> Carlos
+
+* **[Suomi](https://www.pixiv.net/artworks/74266752)**
+> Carlos
