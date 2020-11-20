@@ -1,5 +1,6 @@
 **The following links may contain NSFW contents, view at your own risk.**
 ***
+
 * **["Campaign Menu" Artwork](https://www.pixiv.net/artworks/71194018)**
 > LazyRemnant
 
@@ -25,3 +26,12 @@
 > Peakness Yang
 
 > iCE❄️CORE
+* **[RO635](https://www.patreon.com/posts/girls-frontline-40839309)**
+> uck_eck_uck 
+
+> eLLine
+
+* **[M16A1](https://www.patreon.com/posts/girls-frontline-38358965)**
+> uck_eck_uck 
+
+> eLLine
