@@ -36,6 +36,12 @@
 
 > eLLine
 
+* **[P90](https://www.pixiv.net/artworks/80309864)**
+> 阡陌菌
+
+* **[TAC-50](https://www.pixiv.net/artworks/80294298)**
+> 阡陌菌
+
 * **[Type-97](https://www.pixiv.net/artworks/74266986)**
 > Carlos
 
