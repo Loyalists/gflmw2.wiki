@@ -73,8 +73,9 @@
 > Johnny
 
 ***
-* cod-mod
-* ZoneTool
-* Greyhound
-* blender-cod
-* CoD4-Mod-Tools
+- [momo5502](https://github.com/momo5502) - cod-mod
+- [RektInator](https://github.com/RektInator) - ZoneTool
+- [Scobalula](https://github.com/Scobalula) - Greyhound
+- [CoDEmanX](https://github.com/CoDEmanX) & [SE2Dev](https://github.com/SE2Dev) - blender-cod
+- [dtzxporter](https://github.com/dtzxporter) - Original Wraith Archon & blender-cod
+- Infinity Ward - Call of Duty 4 Mod Tools
