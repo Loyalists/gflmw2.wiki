@@ -1,4 +1,4 @@
-**The following links may contain NSFW contents, view at your own risk.**
+**The following links may contain NSFW contents, use them at your own risk.**
 ***
 
 * **["Campaign Menu" Artwork](https://www.pixiv.net/artworks/71194018)**
